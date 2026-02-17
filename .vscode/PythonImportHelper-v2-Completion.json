@@ -1,0 +1,1008 @@
+[
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "KFold",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "KFold",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "KFold",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "train_test_split",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "RobustScaler",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "RobustScaler",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "RobustScaler",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "RobustScaler",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "xgboost",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "xgboost",
+        "description": "xgboost",
+        "detail": "xgboost",
+        "documentation": {}
+    },
+    {
+        "label": "catboost",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "catboost",
+        "description": "catboost",
+        "detail": "catboost",
+        "documentation": {}
+    },
+    {
+        "label": "SentenceTransformer",
+        "importPath": "sentence_transformers",
+        "description": "sentence_transformers",
+        "isExtraImport": true,
+        "detail": "sentence_transformers",
+        "documentation": {}
+    },
+    {
+        "label": "SentenceTransformer",
+        "importPath": "sentence_transformers",
+        "description": "sentence_transformers",
+        "isExtraImport": true,
+        "detail": "sentence_transformers",
+        "documentation": {}
+    },
+    {
+        "label": "SentenceTransformer",
+        "importPath": "sentence_transformers",
+        "description": "sentence_transformers",
+        "isExtraImport": true,
+        "detail": "sentence_transformers",
+        "documentation": {}
+    },
+    {
+        "label": "SentenceTransformer",
+        "importPath": "sentence_transformers",
+        "description": "sentence_transformers",
+        "isExtraImport": true,
+        "detail": "sentence_transformers",
+        "documentation": {}
+    },
+    {
+        "label": "Image",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "warnings",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "warnings",
+        "description": "warnings",
+        "detail": "warnings",
+        "documentation": {}
+    },
+    {
+        "label": "TfidfVectorizer",
+        "importPath": "sklearn.feature_extraction.text",
+        "description": "sklearn.feature_extraction.text",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_extraction.text",
+        "documentation": {}
+    },
+    {
+        "label": "TfidfVectorizer",
+        "importPath": "sklearn.feature_extraction.text",
+        "description": "sklearn.feature_extraction.text",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_extraction.text",
+        "documentation": {}
+    },
+    {
+        "label": "hstack",
+        "importPath": "scipy.sparse",
+        "description": "scipy.sparse",
+        "isExtraImport": true,
+        "detail": "scipy.sparse",
+        "documentation": {}
+    },
+    {
+        "label": "hstack",
+        "importPath": "scipy.sparse",
+        "description": "scipy.sparse",
+        "isExtraImport": true,
+        "detail": "scipy.sparse",
+        "documentation": {}
+    },
+    {
+        "label": "lightgbm",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "lightgbm",
+        "description": "lightgbm",
+        "detail": "lightgbm",
+        "documentation": {}
+    },
+    {
+        "label": "TruncatedSVD",
+        "importPath": "sklearn.decomposition",
+        "description": "sklearn.decomposition",
+        "isExtraImport": true,
+        "detail": "sklearn.decomposition",
+        "documentation": {}
+    },
+    {
+        "label": "RandomForestRegressor",
+        "importPath": "sklearn.ensemble",
+        "description": "sklearn.ensemble",
+        "isExtraImport": true,
+        "detail": "sklearn.ensemble",
+        "documentation": {}
+    },
+    {
+        "label": "CPUImageFeatures",
+        "kind": 6,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "class CPUImageFeatures:\n    \"\"\"Extract image features without GPU\"\"\"\n    def download_image(self, url, timeout=3):\n        try:\n            response = requests.get(url, timeout=timeout)\n            return Image.open(BytesIO(response.content)).convert('RGB')\n        except:\n            return None\n    def extract_features(self, img):\n        \"\"\"Extract 20 simple but effective features\"\"\"",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "extract_text_features",
+        "kind": 2,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "def extract_text_features(text):\n    \"\"\"Extract 25+ handcrafted features\"\"\"\n    text_str = str(text)\n    text_lower = text_str.lower()\n    features = {}\n    # ===== IPQ (CRITICAL!) =====\n    ipq_patterns = [\n        r'ipq[:\\s]*(\\d+)',\n        r'pack\\s+of\\s+(\\d+)',\n        r'(\\d+)\\s*pack',",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "calculate_smape",
+        "kind": 2,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "def calculate_smape(y_true, y_pred):\n    return np.mean(np.abs(y_pred - y_true) / ((np.abs(y_true) + np.abs(y_pred)) / 2)) * 100\nscaler = RobustScaler()\nX_train_scaled = scaler.fit_transform(X_train)\nX_test_scaled = scaler.transform(X_test)\nkf = KFold(n_splits=10, shuffle=True, random_state=42)\nxgb_models = []\ncat_models = []\ncv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "train_df",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "train_df = pd.read_csv('dataset/train.csv')\ntest_df = pd.read_csv('dataset/test.csv')\nprint(f\"✓ Train: {len(train_df):,} | Test: {len(test_df):,}\")\n# ============================================================================\nprint(\"\\n[2/6] Extracting text features...\")\ntrain_text_features = [extract_text_features(t) for t in train_df['catalog_content']]\ntest_text_features = [extract_text_features(t) for t in test_df['catalog_content']]\nX_train_hc = pd.DataFrame(train_text_features)\nX_test_hc = pd.DataFrame(test_text_features)\nprint(f\"✓ Handcrafted: {X_train_hc.shape[1]} features\")",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "test_df",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "test_df = pd.read_csv('dataset/test.csv')\nprint(f\"✓ Train: {len(train_df):,} | Test: {len(test_df):,}\")\n# ============================================================================\nprint(\"\\n[2/6] Extracting text features...\")\ntrain_text_features = [extract_text_features(t) for t in train_df['catalog_content']]\ntest_text_features = [extract_text_features(t) for t in test_df['catalog_content']]\nX_train_hc = pd.DataFrame(train_text_features)\nX_test_hc = pd.DataFrame(test_text_features)\nprint(f\"✓ Handcrafted: {X_train_hc.shape[1]} features\")\n# Text embeddings",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "train_text_features",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "train_text_features = [extract_text_features(t) for t in train_df['catalog_content']]\ntest_text_features = [extract_text_features(t) for t in test_df['catalog_content']]\nX_train_hc = pd.DataFrame(train_text_features)\nX_test_hc = pd.DataFrame(test_text_features)\nprint(f\"✓ Handcrafted: {X_train_hc.shape[1]} features\")\n# Text embeddings\nprint(\"   Generating embeddings...\")\nembedder = SentenceTransformer('all-MiniLM-L6-v2')\ntrain_emb = embedder.encode(train_df['catalog_content'].tolist(), \n                            batch_size=32, show_progress_bar=True)",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "test_text_features",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "test_text_features = [extract_text_features(t) for t in test_df['catalog_content']]\nX_train_hc = pd.DataFrame(train_text_features)\nX_test_hc = pd.DataFrame(test_text_features)\nprint(f\"✓ Handcrafted: {X_train_hc.shape[1]} features\")\n# Text embeddings\nprint(\"   Generating embeddings...\")\nembedder = SentenceTransformer('all-MiniLM-L6-v2')\ntrain_emb = embedder.encode(train_df['catalog_content'].tolist(), \n                            batch_size=32, show_progress_bar=True)\ntest_emb = embedder.encode(test_df['catalog_content'].tolist(),",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "X_train_hc",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "X_train_hc = pd.DataFrame(train_text_features)\nX_test_hc = pd.DataFrame(test_text_features)\nprint(f\"✓ Handcrafted: {X_train_hc.shape[1]} features\")\n# Text embeddings\nprint(\"   Generating embeddings...\")\nembedder = SentenceTransformer('all-MiniLM-L6-v2')\ntrain_emb = embedder.encode(train_df['catalog_content'].tolist(), \n                            batch_size=32, show_progress_bar=True)\ntest_emb = embedder.encode(test_df['catalog_content'].tolist(),\n                           batch_size=32, show_progress_bar=True)",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "X_test_hc",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "X_test_hc = pd.DataFrame(test_text_features)\nprint(f\"✓ Handcrafted: {X_train_hc.shape[1]} features\")\n# Text embeddings\nprint(\"   Generating embeddings...\")\nembedder = SentenceTransformer('all-MiniLM-L6-v2')\ntrain_emb = embedder.encode(train_df['catalog_content'].tolist(), \n                            batch_size=32, show_progress_bar=True)\ntest_emb = embedder.encode(test_df['catalog_content'].tolist(),\n                           batch_size=32, show_progress_bar=True)\ntrain_emb_df = pd.DataFrame(train_emb, columns=[f'emb_{i}' for i in range(384)])",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "embedder",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "embedder = SentenceTransformer('all-MiniLM-L6-v2')\ntrain_emb = embedder.encode(train_df['catalog_content'].tolist(), \n                            batch_size=32, show_progress_bar=True)\ntest_emb = embedder.encode(test_df['catalog_content'].tolist(),\n                           batch_size=32, show_progress_bar=True)\ntrain_emb_df = pd.DataFrame(train_emb, columns=[f'emb_{i}' for i in range(384)])\ntest_emb_df = pd.DataFrame(test_emb, columns=[f'emb_{i}' for i in range(384)])\nX_train_text = pd.concat([X_train_hc, train_emb_df], axis=1)\nX_test_text = pd.concat([X_test_hc, test_emb_df], axis=1)\nprint(f\"✓ Total text features: {X_train_text.shape[1]}\")",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "train_emb",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "train_emb = embedder.encode(train_df['catalog_content'].tolist(), \n                            batch_size=32, show_progress_bar=True)\ntest_emb = embedder.encode(test_df['catalog_content'].tolist(),\n                           batch_size=32, show_progress_bar=True)\ntrain_emb_df = pd.DataFrame(train_emb, columns=[f'emb_{i}' for i in range(384)])\ntest_emb_df = pd.DataFrame(test_emb, columns=[f'emb_{i}' for i in range(384)])\nX_train_text = pd.concat([X_train_hc, train_emb_df], axis=1)\nX_test_text = pd.concat([X_test_hc, test_emb_df], axis=1)\nprint(f\"✓ Total text features: {X_train_text.shape[1]}\")\n# ============================================================================",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "test_emb",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "test_emb = embedder.encode(test_df['catalog_content'].tolist(),\n                           batch_size=32, show_progress_bar=True)\ntrain_emb_df = pd.DataFrame(train_emb, columns=[f'emb_{i}' for i in range(384)])\ntest_emb_df = pd.DataFrame(test_emb, columns=[f'emb_{i}' for i in range(384)])\nX_train_text = pd.concat([X_train_hc, train_emb_df], axis=1)\nX_test_text = pd.concat([X_test_hc, test_emb_df], axis=1)\nprint(f\"✓ Total text features: {X_train_text.shape[1]}\")\n# ============================================================================\nprint(\"\\n[3/6] Extracting image features...\")\nprint(\"   This will take 15-20 minutes...\")",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "train_emb_df",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "train_emb_df = pd.DataFrame(train_emb, columns=[f'emb_{i}' for i in range(384)])\ntest_emb_df = pd.DataFrame(test_emb, columns=[f'emb_{i}' for i in range(384)])\nX_train_text = pd.concat([X_train_hc, train_emb_df], axis=1)\nX_test_text = pd.concat([X_test_hc, test_emb_df], axis=1)\nprint(f\"✓ Total text features: {X_train_text.shape[1]}\")\n# ============================================================================\nprint(\"\\n[3/6] Extracting image features...\")\nprint(\"   This will take 15-20 minutes...\")\nimg_extractor = CPUImageFeatures()\nprint(\"   Processing training images...\")",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "test_emb_df",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "test_emb_df = pd.DataFrame(test_emb, columns=[f'emb_{i}' for i in range(384)])\nX_train_text = pd.concat([X_train_hc, train_emb_df], axis=1)\nX_test_text = pd.concat([X_test_hc, test_emb_df], axis=1)\nprint(f\"✓ Total text features: {X_train_text.shape[1]}\")\n# ============================================================================\nprint(\"\\n[3/6] Extracting image features...\")\nprint(\"   This will take 15-20 minutes...\")\nimg_extractor = CPUImageFeatures()\nprint(\"   Processing training images...\")\ntrain_img = img_extractor.process_batch(train_df['image_link'].tolist())",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "X_train_text",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "X_train_text = pd.concat([X_train_hc, train_emb_df], axis=1)\nX_test_text = pd.concat([X_test_hc, test_emb_df], axis=1)\nprint(f\"✓ Total text features: {X_train_text.shape[1]}\")\n# ============================================================================\nprint(\"\\n[3/6] Extracting image features...\")\nprint(\"   This will take 15-20 minutes...\")\nimg_extractor = CPUImageFeatures()\nprint(\"   Processing training images...\")\ntrain_img = img_extractor.process_batch(train_df['image_link'].tolist())\nprint(\"   Processing test images...\")",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "X_test_text",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "X_test_text = pd.concat([X_test_hc, test_emb_df], axis=1)\nprint(f\"✓ Total text features: {X_train_text.shape[1]}\")\n# ============================================================================\nprint(\"\\n[3/6] Extracting image features...\")\nprint(\"   This will take 15-20 minutes...\")\nimg_extractor = CPUImageFeatures()\nprint(\"   Processing training images...\")\ntrain_img = img_extractor.process_batch(train_df['image_link'].tolist())\nprint(\"   Processing test images...\")\ntest_img = img_extractor.process_batch(test_df['image_link'].tolist())",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "img_extractor",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "img_extractor = CPUImageFeatures()\nprint(\"   Processing training images...\")\ntrain_img = img_extractor.process_batch(train_df['image_link'].tolist())\nprint(\"   Processing test images...\")\ntest_img = img_extractor.process_batch(test_df['image_link'].tolist())\ntrain_img_df = pd.DataFrame(train_img, columns=[f'img_{i}' for i in range(20)])\ntest_img_df = pd.DataFrame(test_img, columns=[f'img_{i}' for i in range(20)])\nprint(f\"✓ Image features: {train_img_df.shape[1]}\")\n# Combine all\nX_train = pd.concat([X_train_text, train_img_df], axis=1).fillna(0)",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "train_img",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "train_img = img_extractor.process_batch(train_df['image_link'].tolist())\nprint(\"   Processing test images...\")\ntest_img = img_extractor.process_batch(test_df['image_link'].tolist())\ntrain_img_df = pd.DataFrame(train_img, columns=[f'img_{i}' for i in range(20)])\ntest_img_df = pd.DataFrame(test_img, columns=[f'img_{i}' for i in range(20)])\nprint(f\"✓ Image features: {train_img_df.shape[1]}\")\n# Combine all\nX_train = pd.concat([X_train_text, train_img_df], axis=1).fillna(0)\nX_test = pd.concat([X_test_text, test_img_df], axis=1).fillna(0)\nprint(f\"✓ TOTAL FEATURES: {X_train.shape[1]}\")",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "test_img",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "test_img = img_extractor.process_batch(test_df['image_link'].tolist())\ntrain_img_df = pd.DataFrame(train_img, columns=[f'img_{i}' for i in range(20)])\ntest_img_df = pd.DataFrame(test_img, columns=[f'img_{i}' for i in range(20)])\nprint(f\"✓ Image features: {train_img_df.shape[1]}\")\n# Combine all\nX_train = pd.concat([X_train_text, train_img_df], axis=1).fillna(0)\nX_test = pd.concat([X_test_text, test_img_df], axis=1).fillna(0)\nprint(f\"✓ TOTAL FEATURES: {X_train.shape[1]}\")\n# ============================================================================\nprint(\"\\n[4/6] Preparing target...\")",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "train_img_df",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "train_img_df = pd.DataFrame(train_img, columns=[f'img_{i}' for i in range(20)])\ntest_img_df = pd.DataFrame(test_img, columns=[f'img_{i}' for i in range(20)])\nprint(f\"✓ Image features: {train_img_df.shape[1]}\")\n# Combine all\nX_train = pd.concat([X_train_text, train_img_df], axis=1).fillna(0)\nX_test = pd.concat([X_test_text, test_img_df], axis=1).fillna(0)\nprint(f\"✓ TOTAL FEATURES: {X_train.shape[1]}\")\n# ============================================================================\nprint(\"\\n[4/6] Preparing target...\")\ny_train = train_df['price'].values",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "test_img_df",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "test_img_df = pd.DataFrame(test_img, columns=[f'img_{i}' for i in range(20)])\nprint(f\"✓ Image features: {train_img_df.shape[1]}\")\n# Combine all\nX_train = pd.concat([X_train_text, train_img_df], axis=1).fillna(0)\nX_test = pd.concat([X_test_text, test_img_df], axis=1).fillna(0)\nprint(f\"✓ TOTAL FEATURES: {X_train.shape[1]}\")\n# ============================================================================\nprint(\"\\n[4/6] Preparing target...\")\ny_train = train_df['price'].values\ny_train_log = np.log1p(y_train)",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "X_train",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "X_train = pd.concat([X_train_text, train_img_df], axis=1).fillna(0)\nX_test = pd.concat([X_test_text, test_img_df], axis=1).fillna(0)\nprint(f\"✓ TOTAL FEATURES: {X_train.shape[1]}\")\n# ============================================================================\nprint(\"\\n[4/6] Preparing target...\")\ny_train = train_df['price'].values\ny_train_log = np.log1p(y_train)\nprint(\"✓ Using log transformation\")\n# ============================================================================\nprint(\"\\n[5/6] Training optimized models...\")",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "X_test",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "X_test = pd.concat([X_test_text, test_img_df], axis=1).fillna(0)\nprint(f\"✓ TOTAL FEATURES: {X_train.shape[1]}\")\n# ============================================================================\nprint(\"\\n[4/6] Preparing target...\")\ny_train = train_df['price'].values\ny_train_log = np.log1p(y_train)\nprint(\"✓ Using log transformation\")\n# ============================================================================\nprint(\"\\n[5/6] Training optimized models...\")\nprint(\"   Using 10-fold CV for stability...\")",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "y_train",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "y_train = train_df['price'].values\ny_train_log = np.log1p(y_train)\nprint(\"✓ Using log transformation\")\n# ============================================================================\nprint(\"\\n[5/6] Training optimized models...\")\nprint(\"   Using 10-fold CV for stability...\")\ndef calculate_smape(y_true, y_pred):\n    return np.mean(np.abs(y_pred - y_true) / ((np.abs(y_true) + np.abs(y_pred)) / 2)) * 100\nscaler = RobustScaler()\nX_train_scaled = scaler.fit_transform(X_train)",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "y_train_log",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "y_train_log = np.log1p(y_train)\nprint(\"✓ Using log transformation\")\n# ============================================================================\nprint(\"\\n[5/6] Training optimized models...\")\nprint(\"   Using 10-fold CV for stability...\")\ndef calculate_smape(y_true, y_pred):\n    return np.mean(np.abs(y_pred - y_true) / ((np.abs(y_true) + np.abs(y_pred)) / 2)) * 100\nscaler = RobustScaler()\nX_train_scaled = scaler.fit_transform(X_train)\nX_test_scaled = scaler.transform(X_test)",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "scaler",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "scaler = RobustScaler()\nX_train_scaled = scaler.fit_transform(X_train)\nX_test_scaled = scaler.transform(X_test)\nkf = KFold(n_splits=10, shuffle=True, random_state=42)\nxgb_models = []\ncat_models = []\ncv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'─'*50}\")\n    print(f\"Fold {fold + 1}/10\")",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "X_train_scaled",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "X_train_scaled = scaler.fit_transform(X_train)\nX_test_scaled = scaler.transform(X_test)\nkf = KFold(n_splits=10, shuffle=True, random_state=42)\nxgb_models = []\ncat_models = []\ncv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'─'*50}\")\n    print(f\"Fold {fold + 1}/10\")\n    print(f\"{'─'*50}\")",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "X_test_scaled",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "X_test_scaled = scaler.transform(X_test)\nkf = KFold(n_splits=10, shuffle=True, random_state=42)\nxgb_models = []\ncat_models = []\ncv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'─'*50}\")\n    print(f\"Fold {fold + 1}/10\")\n    print(f\"{'─'*50}\")\n    X_tr, X_val = X_train_scaled[train_idx], X_train_scaled[val_idx]",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "kf",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "kf = KFold(n_splits=10, shuffle=True, random_state=42)\nxgb_models = []\ncat_models = []\ncv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'─'*50}\")\n    print(f\"Fold {fold + 1}/10\")\n    print(f\"{'─'*50}\")\n    X_tr, X_val = X_train_scaled[train_idx], X_train_scaled[val_idx]\n    y_tr, y_val = y_train_log[train_idx], y_train_log[val_idx]",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "xgb_models",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "xgb_models = []\ncat_models = []\ncv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'─'*50}\")\n    print(f\"Fold {fold + 1}/10\")\n    print(f\"{'─'*50}\")\n    X_tr, X_val = X_train_scaled[train_idx], X_train_scaled[val_idx]\n    y_tr, y_val = y_train_log[train_idx], y_train_log[val_idx]\n    y_val_orig = y_train[val_idx]",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "cat_models",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "cat_models = []\ncv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'─'*50}\")\n    print(f\"Fold {fold + 1}/10\")\n    print(f\"{'─'*50}\")\n    X_tr, X_val = X_train_scaled[train_idx], X_train_scaled[val_idx]\n    y_tr, y_val = y_train_log[train_idx], y_train_log[val_idx]\n    y_val_orig = y_train[val_idx]\n    # XGBoost (aggressive settings)",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "cv_scores",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "cv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'─'*50}\")\n    print(f\"Fold {fold + 1}/10\")\n    print(f\"{'─'*50}\")\n    X_tr, X_val = X_train_scaled[train_idx], X_train_scaled[val_idx]\n    y_tr, y_val = y_train_log[train_idx], y_train_log[val_idx]\n    y_val_orig = y_train[val_idx]\n    # XGBoost (aggressive settings)\n    xgb_model = xgb.XGBRegressor(",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "all_preds",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "all_preds = []\nfor xgb_m, cat_m in zip(xgb_models, cat_models):\n    xgb_p = np.expm1(xgb_m.predict(X_test_scaled))\n    cat_p = np.expm1(cat_m.predict(X_test_scaled))\n    all_preds.append(0.8 * xgb_p + 0.2 * cat_p)\nfinal_pred = np.mean(all_preds, axis=0)\nfinal_pred = np.maximum(final_pred, 0.01)\nsubmission = pd.DataFrame({\n    'sample_id': test_df['sample_id'],\n    'price': final_pred",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "final_pred",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "final_pred = np.mean(all_preds, axis=0)\nfinal_pred = np.maximum(final_pred, 0.01)\nsubmission = pd.DataFrame({\n    'sample_id': test_df['sample_id'],\n    'price': final_pred\n})\nsubmission.to_csv('test_out.csv', index=False)\nprint(\"\\n\" + \"=\"*70)\nprint(\"✅ CPU-OPTIMIZED SOLUTION COMPLETE!\")\nprint(\"=\"*70)",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "final_pred",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "final_pred = np.maximum(final_pred, 0.01)\nsubmission = pd.DataFrame({\n    'sample_id': test_df['sample_id'],\n    'price': final_pred\n})\nsubmission.to_csv('test_out.csv', index=False)\nprint(\"\\n\" + \"=\"*70)\nprint(\"✅ CPU-OPTIMIZED SOLUTION COMPLETE!\")\nprint(\"=\"*70)\nprint(f\"📁 File: test_out.csv\")",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "submission",
+        "kind": 5,
+        "importPath": "cpu_optimized_solution",
+        "description": "cpu_optimized_solution",
+        "peekOfCode": "submission = pd.DataFrame({\n    'sample_id': test_df['sample_id'],\n    'price': final_pred\n})\nsubmission.to_csv('test_out.csv', index=False)\nprint(\"\\n\" + \"=\"*70)\nprint(\"✅ CPU-OPTIMIZED SOLUTION COMPLETE!\")\nprint(\"=\"*70)\nprint(f\"📁 File: test_out.csv\")\nprint(f\"📊 Predictions: {len(submission):,}\")",
+        "detail": "cpu_optimized_solution",
+        "documentation": {}
+    },
+    {
+        "label": "extract_features",
+        "kind": 2,
+        "importPath": "emergency_script",
+        "description": "emergency_script",
+        "peekOfCode": "def extract_features(text):\n    \"\"\"A slightly simplified feature extractor for speed.\"\"\"\n    text_lower = str(text).lower()\n    f = {}\n    ipq_patterns = [\n        r'ipq[:\\s]*(\\d+)', r'pack\\s+of\\s+(\\d+)', r'(\\d+)\\s*pack',\n        r'count[:\\s]*(\\d+)', r'(\\d+)\\s*ct', r'(\\d+)\\s*count'\n    ]\n    ipq_vals = [int(m) for p in ipq_patterns for m in re.findall(p, text_lower) if m.isdigit()]\n    ipq = max(ipq_vals) if ipq_vals else 1",
+        "detail": "emergency_script",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "emergency_script",
+        "description": "emergency_script",
+        "peekOfCode": "def main():\n    print(\"=\"*70)\n    print(\"EMERGENCY SCRIPT - RUNNING FAST!\")\n    print(\"=\"*70)\n    # 1. Load Data\n    train = pd.read_csv('dataset/train.csv')\n    test = pd.read_csv('dataset/test.csv')\n    # 2. Fast Feature Engineering\n    print(\"[1/3] Extracting features... (fast)\")\n    X_train_hc = pd.DataFrame([extract_features(t) for t in train['catalog_content']])",
+        "detail": "emergency_script",
+        "documentation": {}
+    },
+    {
+        "label": "extract_features",
+        "kind": 2,
+        "importPath": "hybrid_sprint",
+        "description": "hybrid_sprint",
+        "peekOfCode": "def extract_features(text):\n    \"\"\"A slightly simplified feature extractor for speed.\"\"\"\n    text_lower = str(text).lower()\n    f = {}\n    ipq_patterns = [\n        r'ipq[:\\s]*(\\d+)', r'pack\\s+of\\s+(\\d+)', r'(\\d+)\\s*pack',\n        r'count[:\\s]*(\\d+)', r'(\\d+)\\s*ct', r'(\\d+)\\s*count'\n    ]\n    ipq_vals = [int(m) for p in ipq_patterns for m in re.findall(p, text_lower) if m.isdigit()]\n    ipq = max(ipq_vals) if ipq_vals else 1",
+        "detail": "hybrid_sprint",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "hybrid_sprint",
+        "description": "hybrid_sprint",
+        "peekOfCode": "def main():\n    print(\"=\"*70)\n    print(\"HYBRID SPRINT SCRIPT - FINAL ATTEMPT!\")\n    print(\"=\"*70)\n    # 1. Load Data\n    train = pd.read_csv('dataset/train.csv')\n    test = pd.read_csv('dataset/test.csv')\n    # 2. Handcrafted Features (fast)\n    print(\"[1/5] Extracting features...\")\n    X_train_hc = pd.DataFrame([extract_features(t) for t in train['catalog_content']])",
+        "detail": "hybrid_sprint",
+        "documentation": {}
+    },
+    {
+        "label": "extract_features",
+        "kind": 2,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "def extract_features(text):\n    \"\"\"Enhanced feature extraction with better patterns\"\"\"\n    text_str = str(text)\n    text_lower = text_str.lower()\n    features = {}\n    # ===== IPQ (Most Important!) =====\n    ipq_patterns = [\n        r'ipq[:\\s]*(\\d+)', r'pack\\s+of\\s+(\\d+)', r'(\\d+)\\s*pack',\n        r'quantity[:\\s]*(\\d+)', r'count[:\\s]*(\\d+)', r'set\\s+of\\s+(\\d+)',\n        r'(\\d+)\\s*piece', r'(\\d+)\\s*pcs', r'(\\d+)\\s*units?'",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "calculate_smape",
+        "kind": 2,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "def calculate_smape(y_true, y_pred):\n    numerator = np.abs(y_pred - y_true)\n    denominator = (np.abs(y_true) + np.abs(y_pred)) / 2\n    return np.mean(numerator / denominator) * 100\nscaler = RobustScaler()\nX_train_scaled = scaler.fit_transform(X_train)\nX_test_scaled = scaler.transform(X_test)\nkf = KFold(n_splits=N_FOLDS, shuffle=True, random_state=RANDOM_SEED)\nxgb_models = []\nlgb_models = []",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "USE_LOG_TRANSFORM",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "USE_LOG_TRANSFORM = True  # KEY IMPROVEMENT\nN_FOLDS = 5\nRANDOM_SEED = 42\n# ============================================================================\n# STEP 1: LOAD DATA\n# ============================================================================\nprint(\"\\n[1/6] Loading data...\")\ntrain_df = pd.read_csv('dataset/train.csv')\ntest_df = pd.read_csv('dataset/test.csv')\nprint(f\"✓ Train: {len(train_df):,} | Test: {len(test_df):,}\")",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "N_FOLDS",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "N_FOLDS = 5\nRANDOM_SEED = 42\n# ============================================================================\n# STEP 1: LOAD DATA\n# ============================================================================\nprint(\"\\n[1/6] Loading data...\")\ntrain_df = pd.read_csv('dataset/train.csv')\ntest_df = pd.read_csv('dataset/test.csv')\nprint(f\"✓ Train: {len(train_df):,} | Test: {len(test_df):,}\")\nprint(f\"✓ Price range: ${train_df['price'].min():.2f} - ${train_df['price'].max():.2f}\")",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "RANDOM_SEED",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "RANDOM_SEED = 42\n# ============================================================================\n# STEP 1: LOAD DATA\n# ============================================================================\nprint(\"\\n[1/6] Loading data...\")\ntrain_df = pd.read_csv('dataset/train.csv')\ntest_df = pd.read_csv('dataset/test.csv')\nprint(f\"✓ Train: {len(train_df):,} | Test: {len(test_df):,}\")\nprint(f\"✓ Price range: ${train_df['price'].min():.2f} - ${train_df['price'].max():.2f}\")\n# ============================================================================",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "train_df",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "train_df = pd.read_csv('dataset/train.csv')\ntest_df = pd.read_csv('dataset/test.csv')\nprint(f\"✓ Train: {len(train_df):,} | Test: {len(test_df):,}\")\nprint(f\"✓ Price range: ${train_df['price'].min():.2f} - ${train_df['price'].max():.2f}\")\n# ============================================================================\n# STEP 2: ENHANCED FEATURE ENGINEERING\n# ============================================================================\nprint(\"\\n[2/6] Extracting enhanced features...\")\ndef extract_features(text):\n    \"\"\"Enhanced feature extraction with better patterns\"\"\"",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "test_df",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "test_df = pd.read_csv('dataset/test.csv')\nprint(f\"✓ Train: {len(train_df):,} | Test: {len(test_df):,}\")\nprint(f\"✓ Price range: ${train_df['price'].min():.2f} - ${train_df['price'].max():.2f}\")\n# ============================================================================\n# STEP 2: ENHANCED FEATURE ENGINEERING\n# ============================================================================\nprint(\"\\n[2/6] Extracting enhanced features...\")\ndef extract_features(text):\n    \"\"\"Enhanced feature extraction with better patterns\"\"\"\n    text_str = str(text)",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "train_features",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "train_features = [extract_features(t) for t in train_df['catalog_content']]\ntest_features = [extract_features(t) for t in test_df['catalog_content']]\nX_train_hc = pd.DataFrame(train_features)\nX_test_hc = pd.DataFrame(test_features)\nprint(f\"✓ Handcrafted: {X_train_hc.shape[1]} features\")\n# ============================================================================\n# STEP 3: ADD EMBEDDINGS\n# ============================================================================\nprint(\"\\n[3/6] Generating embeddings...\")\nembedder = SentenceTransformer('all-MiniLM-L6-v2')",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "test_features",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "test_features = [extract_features(t) for t in test_df['catalog_content']]\nX_train_hc = pd.DataFrame(train_features)\nX_test_hc = pd.DataFrame(test_features)\nprint(f\"✓ Handcrafted: {X_train_hc.shape[1]} features\")\n# ============================================================================\n# STEP 3: ADD EMBEDDINGS\n# ============================================================================\nprint(\"\\n[3/6] Generating embeddings...\")\nembedder = SentenceTransformer('all-MiniLM-L6-v2')\ntrain_emb = embedder.encode(train_df['catalog_content'].tolist(), ",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "X_train_hc",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "X_train_hc = pd.DataFrame(train_features)\nX_test_hc = pd.DataFrame(test_features)\nprint(f\"✓ Handcrafted: {X_train_hc.shape[1]} features\")\n# ============================================================================\n# STEP 3: ADD EMBEDDINGS\n# ============================================================================\nprint(\"\\n[3/6] Generating embeddings...\")\nembedder = SentenceTransformer('all-MiniLM-L6-v2')\ntrain_emb = embedder.encode(train_df['catalog_content'].tolist(), \n                            batch_size=64, show_progress_bar=True)",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "X_test_hc",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "X_test_hc = pd.DataFrame(test_features)\nprint(f\"✓ Handcrafted: {X_train_hc.shape[1]} features\")\n# ============================================================================\n# STEP 3: ADD EMBEDDINGS\n# ============================================================================\nprint(\"\\n[3/6] Generating embeddings...\")\nembedder = SentenceTransformer('all-MiniLM-L6-v2')\ntrain_emb = embedder.encode(train_df['catalog_content'].tolist(), \n                            batch_size=64, show_progress_bar=True)\ntest_emb = embedder.encode(test_df['catalog_content'].tolist(),",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "embedder",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "embedder = SentenceTransformer('all-MiniLM-L6-v2')\ntrain_emb = embedder.encode(train_df['catalog_content'].tolist(), \n                            batch_size=64, show_progress_bar=True)\ntest_emb = embedder.encode(test_df['catalog_content'].tolist(),\n                          batch_size=64, show_progress_bar=True)\ntrain_emb_df = pd.DataFrame(train_emb, columns=[f'emb_{i}' for i in range(train_emb.shape[1])])\ntest_emb_df = pd.DataFrame(test_emb, columns=[f'emb_{i}' for i in range(test_emb.shape[1])])\nX_train = pd.concat([X_train_hc, train_emb_df], axis=1)\nX_test = pd.concat([X_test_hc, test_emb_df], axis=1)\nX_train = X_train.fillna(0)",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "train_emb",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "train_emb = embedder.encode(train_df['catalog_content'].tolist(), \n                            batch_size=64, show_progress_bar=True)\ntest_emb = embedder.encode(test_df['catalog_content'].tolist(),\n                          batch_size=64, show_progress_bar=True)\ntrain_emb_df = pd.DataFrame(train_emb, columns=[f'emb_{i}' for i in range(train_emb.shape[1])])\ntest_emb_df = pd.DataFrame(test_emb, columns=[f'emb_{i}' for i in range(test_emb.shape[1])])\nX_train = pd.concat([X_train_hc, train_emb_df], axis=1)\nX_test = pd.concat([X_test_hc, test_emb_df], axis=1)\nX_train = X_train.fillna(0)\nX_test = X_test.fillna(0)",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "test_emb",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "test_emb = embedder.encode(test_df['catalog_content'].tolist(),\n                          batch_size=64, show_progress_bar=True)\ntrain_emb_df = pd.DataFrame(train_emb, columns=[f'emb_{i}' for i in range(train_emb.shape[1])])\ntest_emb_df = pd.DataFrame(test_emb, columns=[f'emb_{i}' for i in range(test_emb.shape[1])])\nX_train = pd.concat([X_train_hc, train_emb_df], axis=1)\nX_test = pd.concat([X_test_hc, test_emb_df], axis=1)\nX_train = X_train.fillna(0)\nX_test = X_test.fillna(0)\nprint(f\"✓ Total features: {X_train.shape[1]}\")\n# ============================================================================",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "train_emb_df",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "train_emb_df = pd.DataFrame(train_emb, columns=[f'emb_{i}' for i in range(train_emb.shape[1])])\ntest_emb_df = pd.DataFrame(test_emb, columns=[f'emb_{i}' for i in range(test_emb.shape[1])])\nX_train = pd.concat([X_train_hc, train_emb_df], axis=1)\nX_test = pd.concat([X_test_hc, test_emb_df], axis=1)\nX_train = X_train.fillna(0)\nX_test = X_test.fillna(0)\nprint(f\"✓ Total features: {X_train.shape[1]}\")\n# ============================================================================\n# STEP 4: LOG TRANSFORM TARGET (KEY IMPROVEMENT!)\n# ============================================================================",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "test_emb_df",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "test_emb_df = pd.DataFrame(test_emb, columns=[f'emb_{i}' for i in range(test_emb.shape[1])])\nX_train = pd.concat([X_train_hc, train_emb_df], axis=1)\nX_test = pd.concat([X_test_hc, test_emb_df], axis=1)\nX_train = X_train.fillna(0)\nX_test = X_test.fillna(0)\nprint(f\"✓ Total features: {X_train.shape[1]}\")\n# ============================================================================\n# STEP 4: LOG TRANSFORM TARGET (KEY IMPROVEMENT!)\n# ============================================================================\nprint(\"\\n[4/6] Preparing target variable...\")",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "X_train",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "X_train = pd.concat([X_train_hc, train_emb_df], axis=1)\nX_test = pd.concat([X_test_hc, test_emb_df], axis=1)\nX_train = X_train.fillna(0)\nX_test = X_test.fillna(0)\nprint(f\"✓ Total features: {X_train.shape[1]}\")\n# ============================================================================\n# STEP 4: LOG TRANSFORM TARGET (KEY IMPROVEMENT!)\n# ============================================================================\nprint(\"\\n[4/6] Preparing target variable...\")\ny_train = train_df['price'].values",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "X_test",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "X_test = pd.concat([X_test_hc, test_emb_df], axis=1)\nX_train = X_train.fillna(0)\nX_test = X_test.fillna(0)\nprint(f\"✓ Total features: {X_train.shape[1]}\")\n# ============================================================================\n# STEP 4: LOG TRANSFORM TARGET (KEY IMPROVEMENT!)\n# ============================================================================\nprint(\"\\n[4/6] Preparing target variable...\")\ny_train = train_df['price'].values\nif USE_LOG_TRANSFORM:",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "X_train",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "X_train = X_train.fillna(0)\nX_test = X_test.fillna(0)\nprint(f\"✓ Total features: {X_train.shape[1]}\")\n# ============================================================================\n# STEP 4: LOG TRANSFORM TARGET (KEY IMPROVEMENT!)\n# ============================================================================\nprint(\"\\n[4/6] Preparing target variable...\")\ny_train = train_df['price'].values\nif USE_LOG_TRANSFORM:\n    y_train_transformed = np.log1p(y_train)  # Log transform",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "X_test",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "X_test = X_test.fillna(0)\nprint(f\"✓ Total features: {X_train.shape[1]}\")\n# ============================================================================\n# STEP 4: LOG TRANSFORM TARGET (KEY IMPROVEMENT!)\n# ============================================================================\nprint(\"\\n[4/6] Preparing target variable...\")\ny_train = train_df['price'].values\nif USE_LOG_TRANSFORM:\n    y_train_transformed = np.log1p(y_train)  # Log transform\n    print(\"✓ Using log transformation for prices\")",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "y_train",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "y_train = train_df['price'].values\nif USE_LOG_TRANSFORM:\n    y_train_transformed = np.log1p(y_train)  # Log transform\n    print(\"✓ Using log transformation for prices\")\nelse:\n    y_train_transformed = y_train\n    print(\"✓ Using original prices\")\n# ============================================================================\n# STEP 5: TRAIN WITH OPTIMIZED HYPERPARAMETERS\n# ============================================================================",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "scaler",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "scaler = RobustScaler()\nX_train_scaled = scaler.fit_transform(X_train)\nX_test_scaled = scaler.transform(X_test)\nkf = KFold(n_splits=N_FOLDS, shuffle=True, random_state=RANDOM_SEED)\nxgb_models = []\nlgb_models = []\ncv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'='*60}\")\n    print(f\"Fold {fold + 1}/{N_FOLDS}\")",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "X_train_scaled",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "X_train_scaled = scaler.fit_transform(X_train)\nX_test_scaled = scaler.transform(X_test)\nkf = KFold(n_splits=N_FOLDS, shuffle=True, random_state=RANDOM_SEED)\nxgb_models = []\nlgb_models = []\ncv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'='*60}\")\n    print(f\"Fold {fold + 1}/{N_FOLDS}\")\n    print(f\"{'='*60}\")",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "X_test_scaled",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "X_test_scaled = scaler.transform(X_test)\nkf = KFold(n_splits=N_FOLDS, shuffle=True, random_state=RANDOM_SEED)\nxgb_models = []\nlgb_models = []\ncv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'='*60}\")\n    print(f\"Fold {fold + 1}/{N_FOLDS}\")\n    print(f\"{'='*60}\")\n    X_tr, X_val = X_train_scaled[train_idx], X_train_scaled[val_idx]",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "kf",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "kf = KFold(n_splits=N_FOLDS, shuffle=True, random_state=RANDOM_SEED)\nxgb_models = []\nlgb_models = []\ncv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'='*60}\")\n    print(f\"Fold {fold + 1}/{N_FOLDS}\")\n    print(f\"{'='*60}\")\n    X_tr, X_val = X_train_scaled[train_idx], X_train_scaled[val_idx]\n    y_tr, y_val = y_train_transformed[train_idx], y_train_transformed[val_idx]",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "xgb_models",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "xgb_models = []\nlgb_models = []\ncv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'='*60}\")\n    print(f\"Fold {fold + 1}/{N_FOLDS}\")\n    print(f\"{'='*60}\")\n    X_tr, X_val = X_train_scaled[train_idx], X_train_scaled[val_idx]\n    y_tr, y_val = y_train_transformed[train_idx], y_train_transformed[val_idx]\n    y_val_original = y_train[val_idx]",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "lgb_models",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "lgb_models = []\ncv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'='*60}\")\n    print(f\"Fold {fold + 1}/{N_FOLDS}\")\n    print(f\"{'='*60}\")\n    X_tr, X_val = X_train_scaled[train_idx], X_train_scaled[val_idx]\n    y_tr, y_val = y_train_transformed[train_idx], y_train_transformed[val_idx]\n    y_val_original = y_train[val_idx]\n    # XGBoost with better hyperparameters",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "cv_scores",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "cv_scores = []\nfor fold, (train_idx, val_idx) in enumerate(kf.split(X_train_scaled)):\n    print(f\"\\n{'='*60}\")\n    print(f\"Fold {fold + 1}/{N_FOLDS}\")\n    print(f\"{'='*60}\")\n    X_tr, X_val = X_train_scaled[train_idx], X_train_scaled[val_idx]\n    y_tr, y_val = y_train_transformed[train_idx], y_train_transformed[val_idx]\n    y_val_original = y_train[val_idx]\n    # XGBoost with better hyperparameters\n    xgb_model = xgb.XGBRegressor(",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "all_predictions",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "all_predictions = []\nfor fold in range(N_FOLDS):\n    xgb_pred_log = xgb_models[fold].predict(X_test_scaled)\n    lgb_pred_log = lgb_models[fold].predict(X_test_scaled)\n    if USE_LOG_TRANSFORM:\n        xgb_pred = np.expm1(xgb_pred_log)\n        lgb_pred = np.expm1(lgb_pred_log)\n    else:\n        xgb_pred = xgb_pred_log\n        lgb_pred = lgb_pred_log",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "final_pred",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "final_pred = np.mean(all_predictions, axis=0)\nfinal_pred = np.maximum(final_pred, 0.01)\n# Save\nsubmission = pd.DataFrame({\n    'sample_id': test_df['sample_id'],\n    'price': final_pred\n})\nsubmission.to_csv('test_out.csv', index=False)\nprint(\"\\n\" + \"=\"*80)\nprint(\"✅ SUBMISSION COMPLETE!\")",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "final_pred",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "final_pred = np.maximum(final_pred, 0.01)\n# Save\nsubmission = pd.DataFrame({\n    'sample_id': test_df['sample_id'],\n    'price': final_pred\n})\nsubmission.to_csv('test_out.csv', index=False)\nprint(\"\\n\" + \"=\"*80)\nprint(\"✅ SUBMISSION COMPLETE!\")\nprint(\"=\"*80)",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "submission",
+        "kind": 5,
+        "importPath": "optimized_solution_v2",
+        "description": "optimized_solution_v2",
+        "peekOfCode": "submission = pd.DataFrame({\n    'sample_id': test_df['sample_id'],\n    'price': final_pred\n})\nsubmission.to_csv('test_out.csv', index=False)\nprint(\"\\n\" + \"=\"*80)\nprint(\"✅ SUBMISSION COMPLETE!\")\nprint(\"=\"*80)\nprint(f\"File: test_out.csv\")\nprint(f\"Predictions: {len(submission):,}\")",
+        "detail": "optimized_solution_v2",
+        "documentation": {}
+    },
+    {
+        "label": "ProductPricePredictor",
+        "kind": 6,
+        "importPath": "production_solution",
+        "description": "production_solution",
+        "peekOfCode": "class ProductPricePredictor:\n    \"\"\"Complete pipeline for product price prediction\"\"\"\n    def __init__(self, use_embeddings=True, n_folds=5):\n        self.use_embeddings = use_embeddings\n        self.n_folds = n_folds\n        self.scaler = RobustScaler()\n        self.models = []\n        if use_embeddings:\n            print(\"Loading sentence transformer model...\")\n            self.embedder = SentenceTransformer('all-MiniLM-L6-v2')",
+        "detail": "production_solution",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "production_solution",
+        "description": "production_solution",
+        "peekOfCode": "def main():\n    \"\"\"Main execution pipeline\"\"\"\n    print(\"=\"*70)\n    print(\"SMART PRODUCT PRICING CHALLENGE - SOLUTION\")\n    print(\"=\"*70)\n    print(\"Compliant with all challenge rules - No external data used\")\n    print(\"=\"*70)\n    # Load data\n    print(\"\\n[1/5] Loading datasets...\")\n    train_df = pd.read_csv('dataset/train.csv')",
+        "detail": "production_solution",
+        "documentation": {}
+    },
+    {
+        "label": "train",
+        "kind": 5,
+        "importPath": "sample",
+        "description": "sample",
+        "peekOfCode": "train = pd.read_csv('dataset/train.csv')\nprint(train.head(3))\nprint(\"\\nPrice statistics:\")\nprint(train['price'].describe())",
+        "detail": "sample",
+        "documentation": {}
+    },
+    {
+        "label": "extract_simple_features",
+        "kind": 2,
+        "importPath": "simple_solution",
+        "description": "simple_solution",
+        "peekOfCode": "def extract_simple_features(text):\n    \"\"\"Extract basic features from product description\"\"\"\n    features = {}\n    # Count how many words\n    features['word_count'] = len(str(text).split())\n    # Count how many numbers appear\n    features['number_count'] = sum(c.isdigit() for c in str(text))\n    # Length of text\n    features['text_length'] = len(str(text))\n    # Check for premium words",
+        "detail": "simple_solution",
+        "documentation": {}
+    },
+    {
+        "label": "train",
+        "kind": 5,
+        "importPath": "simple_solution",
+        "description": "simple_solution",
+        "peekOfCode": "train = pd.read_csv('dataset/train.csv')\ntest = pd.read_csv('dataset/test.csv')\nprint(f\"Training data: {len(train)} products\")\nprint(f\"Test data: {len(test)} products\")\n# STEP 2: Simple feature extraction\ndef extract_simple_features(text):\n    \"\"\"Extract basic features from product description\"\"\"\n    features = {}\n    # Count how many words\n    features['word_count'] = len(str(text).split())",
+        "detail": "simple_solution",
+        "documentation": {}
+    },
+    {
+        "label": "test",
+        "kind": 5,
+        "importPath": "simple_solution",
+        "description": "simple_solution",
+        "peekOfCode": "test = pd.read_csv('dataset/test.csv')\nprint(f\"Training data: {len(train)} products\")\nprint(f\"Test data: {len(test)} products\")\n# STEP 2: Simple feature extraction\ndef extract_simple_features(text):\n    \"\"\"Extract basic features from product description\"\"\"\n    features = {}\n    # Count how many words\n    features['word_count'] = len(str(text).split())\n    # Count how many numbers appear",
+        "detail": "simple_solution",
+        "documentation": {}
+    },
+    {
+        "label": "train_features",
+        "kind": 5,
+        "importPath": "simple_solution",
+        "description": "simple_solution",
+        "peekOfCode": "train_features = train['catalog_content'].apply(extract_simple_features)\ntest_features = test['catalog_content'].apply(extract_simple_features)\n# Convert to dataframe\nX_train = pd.DataFrame(train_features.tolist())\nX_test = pd.DataFrame(test_features.tolist())\ny_train = train['price']\nprint(f\"Features extracted: {X_train.shape[1]} features per product\")\n# STEP 4: Train a simple model\nprint(\"\\nTraining model...\")\nmodel = RandomForestRegressor(n_estimators=100, random_state=42)",
+        "detail": "simple_solution",
+        "documentation": {}
+    },
+    {
+        "label": "test_features",
+        "kind": 5,
+        "importPath": "simple_solution",
+        "description": "simple_solution",
+        "peekOfCode": "test_features = test['catalog_content'].apply(extract_simple_features)\n# Convert to dataframe\nX_train = pd.DataFrame(train_features.tolist())\nX_test = pd.DataFrame(test_features.tolist())\ny_train = train['price']\nprint(f\"Features extracted: {X_train.shape[1]} features per product\")\n# STEP 4: Train a simple model\nprint(\"\\nTraining model...\")\nmodel = RandomForestRegressor(n_estimators=100, random_state=42)\nmodel.fit(X_train, y_train)",
+        "detail": "simple_solution",
+        "documentation": {}
+    },
+    {
+        "label": "X_train",
+        "kind": 5,
+        "importPath": "simple_solution",
+        "description": "simple_solution",
+        "peekOfCode": "X_train = pd.DataFrame(train_features.tolist())\nX_test = pd.DataFrame(test_features.tolist())\ny_train = train['price']\nprint(f\"Features extracted: {X_train.shape[1]} features per product\")\n# STEP 4: Train a simple model\nprint(\"\\nTraining model...\")\nmodel = RandomForestRegressor(n_estimators=100, random_state=42)\nmodel.fit(X_train, y_train)\nprint(\"✓ Model trained!\")\n# STEP 5: Make predictions",
+        "detail": "simple_solution",
+        "documentation": {}
+    },
+    {
+        "label": "X_test",
+        "kind": 5,
+        "importPath": "simple_solution",
+        "description": "simple_solution",
+        "peekOfCode": "X_test = pd.DataFrame(test_features.tolist())\ny_train = train['price']\nprint(f\"Features extracted: {X_train.shape[1]} features per product\")\n# STEP 4: Train a simple model\nprint(\"\\nTraining model...\")\nmodel = RandomForestRegressor(n_estimators=100, random_state=42)\nmodel.fit(X_train, y_train)\nprint(\"✓ Model trained!\")\n# STEP 5: Make predictions\nprint(\"\\nMaking predictions...\")",
+        "detail": "simple_solution",
+        "documentation": {}
+    },
+    {
+        "label": "y_train",
+        "kind": 5,
+        "importPath": "simple_solution",
+        "description": "simple_solution",
+        "peekOfCode": "y_train = train['price']\nprint(f\"Features extracted: {X_train.shape[1]} features per product\")\n# STEP 4: Train a simple model\nprint(\"\\nTraining model...\")\nmodel = RandomForestRegressor(n_estimators=100, random_state=42)\nmodel.fit(X_train, y_train)\nprint(\"✓ Model trained!\")\n# STEP 5: Make predictions\nprint(\"\\nMaking predictions...\")\npredictions = model.predict(X_test)",
+        "detail": "simple_solution",
+        "documentation": {}
+    },
+    {
+        "label": "model",
+        "kind": 5,
+        "importPath": "simple_solution",
+        "description": "simple_solution",
+        "peekOfCode": "model = RandomForestRegressor(n_estimators=100, random_state=42)\nmodel.fit(X_train, y_train)\nprint(\"✓ Model trained!\")\n# STEP 5: Make predictions\nprint(\"\\nMaking predictions...\")\npredictions = model.predict(X_test)\n# STEP 6: Create submission file\nsubmission = pd.DataFrame({\n    'sample_id': test['sample_id'],\n    'price': predictions",
+        "detail": "simple_solution",
+        "documentation": {}
+    },
+    {
+        "label": "predictions",
+        "kind": 5,
+        "importPath": "simple_solution",
+        "description": "simple_solution",
+        "peekOfCode": "predictions = model.predict(X_test)\n# STEP 6: Create submission file\nsubmission = pd.DataFrame({\n    'sample_id': test['sample_id'],\n    'price': predictions\n})\nsubmission.to_csv('test_out.csv', index=False)\nprint(\"\\n✅ SUCCESS!\")\nprint(f\"Predictions saved to: test_out.csv\")\nprint(f\"Average predicted price: ${predictions.mean():.2f}\")",
+        "detail": "simple_solution",
+        "documentation": {}
+    },
+    {
+        "label": "submission",
+        "kind": 5,
+        "importPath": "simple_solution",
+        "description": "simple_solution",
+        "peekOfCode": "submission = pd.DataFrame({\n    'sample_id': test['sample_id'],\n    'price': predictions\n})\nsubmission.to_csv('test_out.csv', index=False)\nprint(\"\\n✅ SUCCESS!\")\nprint(f\"Predictions saved to: test_out.csv\")\nprint(f\"Average predicted price: ${predictions.mean():.2f}\")",
+        "detail": "simple_solution",
+        "documentation": {}
+    }
+]
